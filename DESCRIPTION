@@ -1,0 +1,15 @@
+Package: correasy
+Type: Package
+Title: Easy Correlation Analysis with Tables and Plots
+Version: 0.1.0
+Author: Paul Kiarie Njoroge
+Maintainer: Paul Kiarie Njoroge <paulkiarie03@gmail.com>
+Description: A user-friendly package for performing correlation analysis that 
+    provides both statistical tables and visualizations including scatter plots 
+    with regression lines and correlation matrices with heatmaps.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: ggplot2, reshape2
+Suggests: knitr, rmarkdown, testthat
+RoxygenNote: 7.3.3
